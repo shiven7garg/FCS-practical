@@ -1,0 +1,58 @@
+stat, --graph).
+sudo apt update
+sudo apt install git -y
+sudo dnf install git -y
+# Using Homebrew
+# Alternatively, trigger the Xcode command line tool installer
+git --version
+# Set your name and email (included in every commit metadata)
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"
+# Set the default primary branch name to 'main'
+git config --global init.defaultBranch main
+
+# Verify configuration settings
+git config --list
+# Create a project directory and enter it
+mkdir ~/git_demo
+cd ~/git_demo
+# Initialize an empty Git repository (.git directory created)
+git init
+# Create sample files
+echo "# Git Fundamentals Demo" > README.md
+echo "console.log('Hello Git');" > app.js
+# Check repository status (Files listed under 'Untracked files')
+git status
+# Stage a single file
+
+git add README.md
+# Stage all remaining files in the current directory
+git add .
+# Verify staged files (Listed under 'Changes to be committed')
+git status
+# Create a commit with a clear, concise descriptive message
+git commit -m "Initial commit: Add README.md and app.js"
+# Verify that working directory is clean
+git status
+# Append content to README.md
+echo "This lab covers basic Git operations." >> README.md
+# Compare changes between working directory and the last commit
+git diff
+
+# Stage and commit the updated file
+git add README.md
+git commit -m "docs: Update README with lab summary"
+# Display full history details (Commit Hash, Author, Date, Message)
+git log
+# Display a condensed one-line summary per commit
+git log --oneline
+# Display history with change statistics per commit
+git log --stat
+git init
+git status
+git add <file>
+git add .
+git  commit  -m
+git diff
+git log
+git log --oneline

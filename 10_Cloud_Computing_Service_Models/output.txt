@@ -1,0 +1,33 @@
+Output / observations for Practical 10: Cloud computing service models.
+Source PDF pages: 74–78.
+
+Visual terminal screenshots, where present, remain in the original PDF and are not recreated here.
+
+Extracted observations/results:
+Observation
+A virtual machine was successfully created and accessed through the cloud. Basic Linux
+commands were successfully executed.
+This demonstrates IaaS.
+Part B – PaaS
+Open:
+Google App Engine
+PaaS provides a platform where developers can deploy applications without managing
+the physical server and most of the underlying infrastructure.
+Example: Google App Engine.
+Observation:
+The application can be developed and deployed using the cloud platform.
+This demonstrates PaaS.
+Part C – SaaS
+Open:
+Google Docs
+
+1. Open Google Docs.
+2. Create a new document.
+3. Type a few lines.
+4. Save and share the document.
+No server or operating system needs to be managed.
+This demonstrates SaaS.
+Result
+The  IaaS, PaaS, and SaaS cloud service models were studied successfully. IaaS was
+practically demonstrated by creating a cloud-based virtual machine, while PaaS and SaaS
+were understood through cloud application platforms and online software services.

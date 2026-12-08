@@ -1,0 +1,72 @@
+Output / observations for Practical 11: Cloud-based virtual machine.
+Source PDF pages: 79–83.
+
+Visual terminal screenshots, where present, remain in the original PDF and are not recreated here.
+
+Extracted observations/results:
+Observation Table
+S.
+No.
+Operation
+Command
+Result
+1
+Current
+directory
+pwd
+________
+__
+2
+List files
+ls
+________
+
+__
+3
+Create
+directory
+mkdir
+cloudlab
+________
+__
+4
+Change
+directory
+cd cloudlab ________
+__
+5
+Create file
+echo
+________
+__
+6
+Display file
+cat test.txt
+________
+__
+7
+Current user
+whoami
+________
+__
+8
+Memory
+free -h
+________
+__
+9
+Disk space
+df -h
+________
+__
+10
+Linux
+information
+uname -a
+________
+__
+Result
+A cloud-based Ubuntu Linux virtual machine was successfully created and configured.
+Basic Linux operations such as creating directories, creating and displaying files, checking
+memory,  checking  disk  space,  and  viewing  system  information  were  successfully
+performed.

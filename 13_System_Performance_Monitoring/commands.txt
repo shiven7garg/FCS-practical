@@ -1,0 +1,11 @@
+Top
+htop
+vmstat
+iostat
+free
+sudo apt install htop
+top
+htop
+vmstat
+iostat
+free -h

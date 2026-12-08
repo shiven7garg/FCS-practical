@@ -1,0 +1,50 @@
+Git and GitHub. This module establishes practical fluency in linking local repositories to
+# Create and move into project workspace
+mkdir ~/github-sync-demo
+cd ~/github-sync-demo
+# Initialize local Git repository
+git init
+# Create initial sample file
+echo "# GitHub Synchronization Lab" > README.md
+echo "console.log('Sync complete!');" > index.js
+
+# Stage and commit
+git add .
+git commit -m "feat: Initial project setup"
+# Ensure current branch is named 'main'
+git branch -M main
+# Add the remote repository alias named 'origin'
+git remote add origin https://github.com/YOUR_USERNAME/github-sync-demo.git
+# Verify remote connection details
+git remote -v
+# Push local main branch to remote 'origin' and set upstream tracking (-u)
+git push -u origin main
+# Navigate to home directory
+cd ~
+# Clone the remote repository into a new folder 'cloned_project'
+git clone https://github.com/YOUR_USERNAME/github-sync-demo.git cloned_project
+# Move into cloned project directory
+cd ~/cloned_project
+# Verify commit history matches original project
+git log --oneline
+# Make modifications inside cloned copy
+echo "New line added from secondary environment." >> README.md
+# Stage, commit, and push changes
+git add README.md
+git commit -m "docs: Update README from secondary workspace"
+git push
+Return to your original local repository and retrieve the updates pushed from the second
+# Return to primary project directory
+cd ~/github-sync-demo
+# Fetch and merge remote changes in a single command
+git pull origin main
+# Inspect README.md to verify new contents arrived
+cat README.md
+# Verify local log updated smoothly
+git log –oneline
+git remote add
+git remote -v
+git
+git  clone  <url>
+git
+git

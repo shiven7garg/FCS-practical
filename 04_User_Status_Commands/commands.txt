@@ -1,0 +1,29 @@
+uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options
+whoami, id, who, and tty.
+whoami
+whoami
+id
+id [OPTIONS] [USERNAME]
+who
+who [OPTIONS]
+tty
+tty [OPTIONS]
+sudo (Superuser Do)
+sudo [OPTIONS] COMMAND
+
+uname (Unix Name)
+uname [OPTIONS]
+uptime
+uptime [OPTIONS]
+free
+free [OPTIONS]
+hostname
+hostname [OPTIONS]
+date
+date [OPTIONS] [+FORMAT]
+cal (Calendar)
+cal [OPTIONS] [[MONTH] YEAR]
+clear
+clear
+reboot
+reboot [OPTIONS]

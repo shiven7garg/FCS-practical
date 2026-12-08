@@ -1,0 +1,121 @@
+Practical 8: Basic Linux command-line operations
+================================================
+
+8. To learn and execute basic Linux command-line operations for file management,
+directory navigation, file viewing, and obtaining command help through the
+terminal.
+Objective
+To introduce students to the Linux Command-Line Interface (CLI), establishing foundational skills for
+navigating the filesystem hierarchy, performing file and directory management, inspecting textual data,
+and utilizing built-in documentation to independently discover command parameters.
+Learning Outcomes
+By the end of this lab, students will be able to:
+●Navigate the Linux directory tree using absolute and relative pathnames with
+●Perform standard file and directory management tasks, including creation (touch,
+●Inspect and analyze text file contents using whole-file output (cat), paginated
+viewing (less), and head/tail viewing (head, tail).
+●Retrieve command  documentation  and  syntax  assistance  directly  from  the
+terminal using man, whatis, info, and --help flags.
+Procedure:
+1.1. Environment Navigation & Inspection:Directory Traversal.
+Verify your current location in the filesystem hierarchy and explore directory contents
+using various flags.
+2.2. Directory & File Creation:Creation & Structure.
+Construct a structured directory hierarchy and create sample text files.
+3.3. File Copying, Moving, and Renaming:File Manipulation.
+Manipulate files across directories and perform renaming operations.
+4.4. Viewing File Contents:File Content Inspection.
+Inspect text file contents using different utilities tailored for short and long files.
+
+head -n 5 /etc/passwd
+tail -n 5 /etc/passwd
+5.5. Obtaining Command Assistance & Documentation:Help Systems.
+Learn how to independently research command parameters and system utility usage.
+man mkdir
+man -k "directory"
+6.6. Directory & File Removal:Safe Cleanup.
+Safely delete test files and empty directories using interactive confirmation flags.
+Command Quick-Reference Summary
+
+Category
+Command
+Primary Function
+Frequently
+Used
+Options
+Navigation
+Print
+working
+directory
+(None standard)
+List
+directory
+contents
+-l  (long  format),  -a
+(show  hidden),  -h
+(human-readable
+sizes)
+Change directory
+~ (home), .. (parent
+folder),  -  (previous
+directory)
+Management
+-p  (create  parent
+paths as needed), -v
+(verbose)
+Create empty file /
+update timestamp
+(None  standard  for
+simple creation)
+Copy
+files/directories
+-r  (recursive  for
+folders),
+-i
+(interactive mode)
+Move  or  rename
+files/directories
+-i (interactive mode),
+-v (verbose)
+Remove  files  or
+directories
+-r  (recursive),  -f
+(force), -i (interactive
+
+Category
+Command
+Primary Function
+Frequently
+Used
+Options
+prompt)
+Viewing
+Display entire file
+-n (number all lines)
+Interactive
+paginated viewer
+-N  (show  line
+numbers); press / to
+search, q to quit
+head / tail
+View top or bottom
+lines
+-n <count> (number
+of lines to output)
+Help System
+man
+Comprehensive
+manual page
+Section
+numbers
+(e.g., man 1 ls, man 2
+read)
+One-line  summary
+lookup
+(None standard)
+--help
+Inline flag for quick
+options
+Added  after  almost
+any command (e.g.,
+Sample output (Ubuntu 24.04 cloud VM) – Experiment 8

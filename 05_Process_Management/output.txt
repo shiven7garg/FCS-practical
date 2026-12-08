@@ -1,0 +1,6 @@
+Output / observations for Practical 5: Process creation and management using system calls.
+Source PDF pages: 37–42.
+
+Visual terminal screenshots, where present, remain in the original PDF and are not recreated here.
+
+No clearly labelled textual output, observation, or result was extractable for this section. Refer to the original PDF for visual screenshots.

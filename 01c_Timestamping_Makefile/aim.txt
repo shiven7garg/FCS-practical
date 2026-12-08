@@ -1,0 +1,16 @@
+Practical 1(c): Time stamping and automating execution using makefile
+=====================================================================
+
+Sample output (Ubuntu 24.04 cloud VM) – Experiment 1(b)
+c) Automating the execution using Make file.
+int a,b,c;
+a = add(3,4);
+b = sub(3,2);
+c = mul(3,2);
+Second file named add.c and write
+Third file named sub.c and write
+Fourth file named mul.c and write
+Fifth file named calc.h and write
+Then write make file :
+Then write clean:
+Sample output (Ubuntu 24.04 cloud VM) – Experiment 1(c)

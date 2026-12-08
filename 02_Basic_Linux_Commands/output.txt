@@ -1,0 +1,6 @@
+Output / observations for Practical 2: Basic Linux commands.
+Source PDF pages: 19–25.
+
+Visual terminal screenshots, where present, remain in the original PDF and are not recreated here.
+
+No clearly labelled textual output, observation, or result was extractable for this section. Refer to the original PDF for visual screenshots.

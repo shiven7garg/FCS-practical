@@ -1,0 +1,6 @@
+Output / observations for Practical 1(c): Time stamping and automating execution using makefile.
+Source PDF pages: 13–18.
+
+Visual terminal screenshots, where present, remain in the original PDF and are not recreated here.
+
+No clearly labelled textual output, observation, or result was extractable for this section. Refer to the original PDF for visual screenshots.

@@ -1,0 +1,6 @@
+Output / observations for Practical 4: Basic and user status commands.
+Source PDF pages: 30–36.
+
+Visual terminal screenshots, where present, remain in the original PDF and are not recreated here.
+
+No clearly labelled textual output, observation, or result was extractable for this section. Refer to the original PDF for visual screenshots.

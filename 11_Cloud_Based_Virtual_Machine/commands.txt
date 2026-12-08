@@ -1,0 +1,9 @@
+pwd
+ls
+mkdir
+cd cloudlab ________
+echo
+cat test.txt
+whoami
+free -h
+uname -a

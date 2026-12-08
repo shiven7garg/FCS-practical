@@ -1,0 +1,47 @@
+Output / observations for Practical 13: System performance monitoring.
+Source PDF pages: 90–96.
+
+Visual terminal screenshots, where present, remain in the original PDF and are not recreated here.
+
+Extracted observations/results:
+Observation Table
+S.
+No.
+Comman
+d
+Parameter Monitored
+Observatio
+n
+1
+top
+CPU & Processes
+_________
+_
+2
+htop
+CPU, Memory &
+_________
+
+Processes
+_
+3
+vmstat
+CPU & Memory
+_________
+_
+4
+iostat
+Disk Activity
+_________
+_
+5
+free -h
+Memory & Swap
+_________
+_
+Result
+The performance of the Linux computer system was successfully analyzed by
+monitoring CPU utilization, memory usage, disk activity, and running processes using
+the top, htop, vmstat, iostat, and free commands.
+
+Sample output (Ubuntu 24.04 cloud VM) – Experiment 13
